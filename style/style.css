@@ -1222,6 +1222,20 @@ footer .footnote .highlight {
 .no-float {
   float: none !important;
 }
+
+/* whatsapp-icon---------- */
+.whatsapp-icon-floting svg,
+.whatsapp-icon-floting svg path {
+  fill: #ffffff !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.whatsapp-icon-floting svg {
+  width: 30px !important;
+  height: 34px !important;
+}
+
 @media (max-width: 767px) {
   ul.timeline:before {
       left: 40px;
