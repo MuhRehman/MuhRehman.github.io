@@ -1535,6 +1535,8 @@ footer .footnote .highlight {
   }
   section:nth-of-type(2) .skills-wrapper .me {
     margin: 0;
+      height: 40%;
+        width: 40%;
   }
   section:nth-of-type(2) .bar {
     max-width: 90%;
