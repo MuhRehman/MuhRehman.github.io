@@ -141,27 +141,41 @@ body {
 }
 
 .whatsapp-icon-floting {
-    position:fixed;
-    width:60px;
-    height:60px;
-    bottom:40px;
-    right:18px;
-    background-color:#25d366;
-    color:#FFF;
-    border-radius:50px;
-    text-align:center;
-    font-size:30px;
-    -webkit-box-shadow: 2px 2px 3px #999;
-    box-shadow: 2px 2px 3px #999;
-    z-index:100;
+  position: fixed;
+  right: 18px;
+  bottom: 40px;
+  width: 60px;
+  height: 60px;
+  box-sizing: border-box;
   display: flex;
-      justify-content: center;
-    align-items: center;
+  align-items: center;
+  justify-content: center;
+  background-color: #25d366;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  line-height: 0;
+  animation: waPulse 2s ease-in-out infinite;
 }
-.my-float{
-    width: 30px;
-    fill: white;
-    background: transparent;
+.whatsapp-icon-floting:hover {
+  background-color: #1ebe5b;
+}
+.whatsapp-icon-floting .my-float {
+  display: block;
+  flex-shrink: 0;
+  width: 30px;
+  height: 34px;
+  max-width: none;
+  fill: #fff;
+  background: transparent;
+  position: static;
+}
+@keyframes waPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-icon-floting { animation: none; }
 }
 
 #preload {
